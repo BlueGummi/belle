@@ -10,8 +10,8 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.29.2",
-    "astro": "^4.16.19",
+    "@astrojs/starlight": "^0.36.0",
+    "astro": "^5.14.5",
     "astro-expressive-code": "^0.38.3",
     "sharp": "^0.32.5"
   },
